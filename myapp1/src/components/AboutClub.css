@@ -1,0 +1,67 @@
+.info_containers {
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 5%;
+  height: auto;
+}
+
+.training_container {
+  border-radius: 20px;
+  background: rgb(232, 237, 239);
+  height: 250px;
+}
+
+.training_container img {
+  height: 80px;
+  width: 80px;
+  margin-left: 40%;
+  margin-top: 5%;
+}
+
+.training_container h2, .training_container h4 {
+  color: black;
+  text-align: center;
+}
+
+.community_container {
+  border-radius: 20px;
+  background: rgb(232, 237, 239);
+  height: 250px;
+}
+
+.community_container img {
+  height: 80px;
+  width: 80px;
+  margin-left: 38%;
+  margin-top: 5%;
+}
+
+.community_container h2, .community_container h4 {
+  color: black;
+  text-align: center;
+}
+
+.tournaments_container {
+  border-radius: 20px;
+  background: rgb(232, 237, 239);
+  height: 250px;
+}
+
+.tournaments_container img {
+  height: 80px;
+  width: 80px;
+  margin-left: 38%;
+  margin-top: 5%;
+}
+
+.tournaments_container h2, .tournaments_container h4 {
+  color: black;
+  text-align: center;
+}
+
+h4{
+  padding: 15px;
+}

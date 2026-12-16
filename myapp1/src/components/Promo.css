@@ -1,0 +1,28 @@
+.promo{
+    width: 100%;
+    height: 320px;
+    background-image: url("tennis_background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+h1,h3{
+  color: rgb(231, 231, 231);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.promo_section{
+  margin-left: 5%;
+}
+
+#join_club_btn{
+  background-color: rgb(164, 246, 41);
+  width: 180px;
+  height: 50px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  font-size: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  cursor: pointer;
+}
